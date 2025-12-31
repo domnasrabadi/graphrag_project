@@ -1,0 +1,279 @@
+---
+tags:
+- ai-agents
+- model-algorithms
+- experiment-design
+creation_date: '2025-07-06'
+---
+1. [[#1 A Comprehensive Survey of Deep Research: Systems, Methodologies, and Applications|1 A Comprehensive Survey of Deep Research: Systems, Methodologies, and Applications]]
+	1. [[#1 A Comprehensive Survey of Deep Research: Systems, Methodologies, and Applications#1.1 Metadata|1.1 Metadata]]
+2. [[#2 Introduction|2 Introduction]]
+3. [[#3 Evolution & Framework|3 Evolution & Framework]]
+4. [[#4 Technical trajectories|4 Technical trajectories]]
+5. [[#5 Comparative Analysis & Evaluation of Deep Research Systems|5 Comparative Analysis & Evaluation of Deep Research Systems]]
+6. [[#6 Architectures|6 Architectures]]
+7. [[#7 Evaluation methods|7 Evaluation methods]]
+
+
+# 1 A Comprehensive Survey of Deep Research: Systems, Methodologies, and Applications
+
+## 1.1 Metadata
+- Author: RENJUN XU∗ and JINGWEN PENG, Zhejiang University, China
+- Category: pdf
+- Document Tags: good obsidian 
+- URL: https://readwise.io/reader/document_raw_content/327245239
+
+---
+
+# 2 Introduction
+- Deep Research = systematic application of AI to automate and enhance research processes
+    - 3 core dimensions
+        - Intelligent Knowledge Discovery = automated literature search, hypothesis generation, pattern recognition across heterogeneous data sources
+        - End-to-End Workflow Automation = AI-driven pipelines for experimental design, data collection, analysis, result interpretation
+        - Collaborative Intelligence Enhancement = human-AI collaboration via natural-language interfaces, visualisations, dynamic knowledge representation
+- distinguishing features
+    - autonomous workflow orchestration + specialised research tools absent in adjacent AI systems
+    - integrated reasoning and cross-functional tool usage beyond isolated citation managers, search engines, or statistical packages
+    - environmental interaction, tool integration, workflow automation absent in simple LLM-wrapper applications
+# 3 Evolution & Framework
+- evolutionary trajectory
+    - Origin and Early Exploration = 2023 - Feb 2025
+    - Technological Breakthrough and Competitive Rivalry = Feb - Mar 2025
+    - Ecosystem Expansion and Multi-modal Integration = Mar 2025 - Present - marked by diverse ecosystem maturation
+- transformative potential
+    - Academic Innovation = faster hypothesis validation via automated literature synthesis (e.g. HotpotQA benchmarks) + discovery of interdisciplinary links
+    - Enterprise Transformation = large-scale data-driven decision-making
+    - Democratisation of Knowledge = lower entry barriers through open-source implementations
+- survey investigates 3 fundamental questions
+    - *how do architectural choices impact Deep Research effectiveness?*
+    - *what technical innovations exist in LLM fine-tuning, retrieval, workflow orchestration?*
+    - *how do systems balance performance, usability, ethics when comparing approaches such as n8n and OpenAI / AgentsSDK?*
+- contributions
+    - Methodological = novel taxonomy categorising systems from foundation models to knowledge-synthesis capabilities
+    - Analytical = comparative analysis across evaluation metrics highlighting strengths and limitations
+    - Practical = roadmap for future development focusing on emerging architectures and integration opportunities
+- hierarchical technical framework
+    - Foundation Models and Reasoning Engines
+        - General LLMs = GPT-4, Gemini vs Specialised Models = o3, DeepSeek-R1
+        - reasoning techniques = chain-of-thought, tree-of-thought architectures
+        - context handling + memory mechanisms
+    - Tool Utilisation and Environmental Interaction - web navigation + content processing
+    - Task Planning and Execution Control
+        - research task decomposition
+        - hierarchical planning methods
+        - autonomous execution monitoring
+        - multi-agent collaboration
+    - Knowledge Synthesis and Output Generation
+        - information evaluation + source verification
+        - structured report generation
+        - interactive presentation
+- model enhancements for research tasks
+    - specialised training corpora + fine-tuning for analytical and reasoning skills
+    - reasoning aided by chain-of-thought and tree-of-thought techniques navigating complex information landscapes
+- context understanding and memory mechanisms
+    - early systems limited by small context windows
+    - contemporary methods = episodic buffers, hierarchical compression, attention-based retrieval extending effective context
+- reasoning capability evolution
+    - early zero-shot / few-shot prompting
+    - current explicit frameworks = chain-of-thought, tree-of-thought, graph-based reasoning
+    - mirrors human scientific discourse with alternative viewpoint representation + structured hypothesis evaluation
+# 4 Technical trajectories
+- technical evolution trajectory → increasing integration, autonomy, and multimodality
+- tool utilization and environmental interaction = capability for Deep Research systems to gather and process external information beyond core language model functions
+    - technical evolution
+        - initial state = simple API search queries with limited interaction
+        - current systems = dynamic web navigation, authentication handling, interactive-element manipulation
+        - advanced = semantic understanding of web structures enabling adaptive extraction and multi-page flows
+    - content processing technology
+        - goal = extract semantic structure from unstructured content and integrate insights across diverse formats
+        - current toolchains = specialised databases, analytical frameworks, domain-specific services
+        - advanced = dynamic tool selection and orchestration to compose custom research workflows
+- research task planning = decomposition of research objectives into manageable tasks
+    - technical evolution
+        - early = linear task lists similar to first-generation agent frameworks
+        - modern = hierarchical planning with dynamic refinement from intermediate results and discoveries
+        - advanced = structured exploration methodologies for complex solution spaces
+    - example framework = OpenAI / AgentsSDK supports goal decomposition, execution tracking, adaptive refinement
+- autonomous execution and monitoring
+    - technical evolution
+        - early = sequential execution with minimal error handling
+        - current = concurrent paths, comprehensive monitoring, dynamic error response
+        - advanced = self-supervision featuring success criteria, failure detection, autonomous recovery
+- multi-agent collaboration framework
+    - technical evolution
+        - early = monolithic agents with undifferentiated capabilities
+        - modern = specialised roles plus coordination protocols and shared memory
+        - advanced = dynamic role allocation, consensus-building, conflict resolution strategies
+- information evaluation = critical assessment of information quality
+    - technical evolution
+        - early = source reputation heuristics
+        - modern = evaluation frameworks combining source traits, content features, and knowledge consistency
+        - advanced = uncertainty modelling, contradiction detection, evidential reasoning
+- report generation
+    - current = hierarchical organisation, evidence integration, coherent argumentation
+    - advanced = audience-adaptive outputs based on expertise, needs, and context
+- interactive presentation
+    - modern = dynamic exploration with drill-down, source verification, alternative viewpoint examination
+    - advanced = collaborative refinement through iterative feedback and adaptive responses
+# 5 Comparative Analysis & Evaluation of Deep Research Systems
+- comparative implementation patterns
+    - task planning mechanisms + error handling
+        - OpenAI / AgentsSDK = hierarchical decomposition, automated retries, checkpoint recovery
+        - Agent-RL / ReSearch = reinforcement-learning planning, adaptive ordering, progressive fallback
+        - smolagents / open_deep_research = task-queue management with priority scheduling
+        - TARS = process templates, event-driven coordination, basic retry logic
+    - collaboration infrastructure
+        - OpenAI / AgentsSDK = supervisor-worker architecture with standard agent messaging
+        - Flowith / OracleMode and similar = multi-agent configurations with shared memory
+        - grapeot / deep_research_agent = single-agent linear execution
+    - source evaluation mechanisms
+        - OpenAI / DeepResearch = source corroboration, authority ranking
+        - Perplexity / DeepResearch = diversity metrics, publication-date filtering
+        - mshumer / OpenDeepResearcher = venue filtering, citation count tracking
+        - HKUDS / Auto-Deep-Research = basic categorisation, recency filtering
+        - grapeot / deep_research_agent = evidence classification, contradictory-claim detection
+        - OpenManus = source-type categorisation, metadata filtering
+    - output structuring
+        - OpenAI / DeepResearch = hierarchical report generation
+        - Perplexity / DeepResearch = citation-based organisation with inline attribution
+        - mshumer / OpenDeepResearcher = template-based document generation
+        - others = markdown formats or minimal raw-data presentation
+    - user interaction features
+        - OpenAI / DeepResearch = query clarification dialogue, result expansion
+        - Perplexity / DeepResearch = source exploration interface, follow-up questioning
+        - grapeot / deep_research_agent = interactive exploration with citation navigation
+        - dzhng / deep-research = batch processing with minimal interaction
+    - academic database integration
+        - OpenAI / DeepResearch = ArXiv, IEEE Xplore, PubMed, Google Scholar
+        - Perplexity / DeepResearch = ArXiv, PubMed, JSTOR, ACM Digital Library
+        - dzhng / deep-research = ArXiv, Semantic Scholar
+        - Camel-AI / OWL = custom corpus integration
+        - mshumer / OpenDeepResearcher = open-access PDF repositories
+        - HKUDS / Auto-Deep-Research = university library and institutional repositories
+    - methodology analysis features
+        - OpenAI / DeepResearch = citation management with IEEE, APA, MLA, Chicago formats
+        - Perplexity / DeepResearch = statistical-method identification, study-design classification
+        - Camel-AI / OWL = research design pattern recognition and methodology comparison
+    - market information + decision support
+        - Gemini / DeepResearch = news APIs, SEC filings, competitor analysis templates
+        - Manus, n8n = CRM integration, custom data pipelines, executive summary generation
+        - Agent-RL / ReSearch = pattern recognition, causal analysis, real-time data feeds
+        - Flowith / OracleMode = scenario planning tools, strategic briefing generation
+        - TARS = dashboard creation, notification systems for strategic decision support
+- performance metrics and benchmarking = frameworks and datasets that measure Deep Research system effectiveness across tasks and domains
+    - benchmarks
+        - AAAR-1.0 = research-assistance benchmark with 150 multi-domain tasks
+            - key metric = retrieval + reasoning capability
+        - DSBench = data-science benchmark (details omitted in snippet)
+        - SciCode = scientific-coding benchmark with 20 real-world tasks
+            - key metric = end-to-end task completion rate curated by scientists
+            - secondary metric = code quality
+        - MASSW = scientific-workflow benchmark assessing orchestration quality
+        - MMSci = multimodal-science benchmark featuring graduate-level questions
+            - key metric = cross-modal understanding
+        - TPBench = theoretical-physics benchmark
+            - key metric = problem-solving accuracy
+- system-level reporting features
+    - OpenAI / DeepResearch
+        - content organisation = hierarchical structure with 5+ sections + executive summaries
+        - information diversity = cross-domain source integration
+        - verification = statement-level citation linking + contradiction flagging
+    - Gemini / DeepResearch
+        - content organisation = multi-level headings + standardised formatting
+        - information diversity = multi-perspective source inclusion
+        - verification = source-credibility metrics + confidence indicators
+    - Perplexity / DeepResearch
+        - content organisation = progressive disclosure with expandable sections
+        - verification = direct-quote attribution + inline source linking
+    - mshumer / OpenDeepResearcher
+        - content organisation = template-based document structure, consistent formatting
+    - grapeot / deep_research_agent
+        - content organisation = minimal formatting, content-focused presentation
+    - Agent-RL / ReSearch
+        - information diversity = real-time aggregation across platforms + topic-based source categorisation
+        - novel connection mechanisms = pattern-based insight generation and contradiction detection algorithms documented in repository
+# 6 Architectures
+- architectural implementation patterns = common system designs for Deep Research
+    - monolithic architecture pattern
+        - centralized control flow = single reasoning engine manages global state and execution context
+        - tightly coupled integration = specialised modules (web browsing, document processing) attach directly to controller
+        - shared memory architecture = one memory store accessible to all components
+        - strengths = reasoning coherence, implementation simplicity
+        - suited for focused workflows with stable requirements
+    - pipeline-based architecture pattern
+        - sequential component organisation = tasks flow through ordered processing stages
+        - standardized interfaces = clear data-transform specs enable module replacement
+        - staged processing logic = each stage performs a defined transformation with minimal global state
+        - configurable workflow paths = conditional routing based on intermediate results
+        - strengths = extensibility + component reusability for customised workflows
+    - multi-agent architecture pattern
+        - distributed functional decomposition = specialised agents assume roles such as searcher, analyst, critic
+        - explicit coordination mechanisms = message passing + task delegation protocols
+        - autonomous decision logic = each agent reasons within its domain
+        - dynamic task allocation = workload balanced against agent capabilities + system load
+        - strengths = parallelisation, fault tolerance for complex multi-domain tasks
+    - hybrid architecture pattern
+        - tiered architectural organisation = different patterns applied at different system layers
+        - domain-specific optimisation = choose architecture per processing requirement
+        - flexible integration mechanisms = shared interfaces link heterogeneous components
+        - adaptive execution frameworks = control logic swaps strategies based on task characteristics
+        - strengths = balances coherence, extensibility, parallelism for diverse research needs
+- information acquisition bottlenecks
+    - parallel search and retrieval
+        - concurrent query execution = run many queries simultaneously to reduce latency
+        - query coordination + deduplication = avoid redundant calls while ensuring coverage
+- tool integration frameworks
+    - tool selection and composition = pick optimal tools per task + context
+    - tool execution monitoring
+        - OpenAI implementation = success criteria verification + fallback for failures
+        - Agent-RL / ReSearch = simplified tracking + basic retries for common errors
+- technical challenges + solutions
+    - hallucination control + factual consistency
+        - source grounding techniques = strict attribution linking all content to cited sources (Perplexity / DeepResearch, OpenAI / DeepResearch)
+        - lightweight grounding = citation tracking + verification in open-source agents (grapeot / deep_research_agent)
+    - contradiction detection + resolution = identify inconsistent claims and reconcile evidence
+    - reliability frameworks = self-supervision, error detection, autonomous recovery
+- multi-dimensional evaluation framework
+    - human assessment
+        - functional evaluation = task completion in WebArena, MobileArena
+        - expert evaluation + user studies = SUS scores, interviews
+    - information retrieval metrics = precision / recall using TREC benchmarks
+    - cross-domain evaluation
+        - academic research = LitReview benchmark, MethodEval
+        - business intelligence = MarketInsight, FinEval
+    - non-functional evaluation = response time, resource utilisation, error rates, stability
+    - benchmark assessment = standardised tests for comprehensive performance measurement
+# 7 Evaluation methods 
+- evaluation dimensions for deep research systems
+    - task completion capability assessment
+        - task success rate metrics = quantitative measure of whether a research task is finished correctly
+        - multi-attempt resolution rate = proportion of tasks solved after iterative retries, capturing resilience and adaptability
+    - information retrieval quality evaluation
+        - precision = relevance of retrieved information
+        - recall = comprehensiveness of coverage
+        - f1 score = harmonic mean balancing precision + recall
+        - source diversity metric = breadth of perspectives and publication types used
+    - knowledge synthesis accuracy assessment
+        - factual consistency metric = verifies generated statements against cited sources to catch hallucinations
+        - logical coherence assessment = checks reasoning chains and inference validity, often via expert review
+- non-functional evaluation metrics
+    - performance and efficiency
+        - response time profiling = duration to deliver results on standard tasks
+    - reliability and stability
+        - error rate analysis = frequency of failures across varied scenarios, including adversarial cases
+        - long-term stability metric = consistency of performance over extended sessions and repeated runs
+    - user experience and usability
+        - learning curve metric = time new users need to reach proficiency, segmented by technical background
+- methodology evaluation gap
+    - no current benchmark quantitatively grades research-method strengths or weaknesses
+        - future direction = expert-annotated paper corpus with labelled methodological quality for system scoring
+- emerging evaluation approaches
+    - interactive evaluation frameworks
+        - questbench = benchmark testing an ai’s ability to spot missing information and ask clarifying questions
+    - multimodal research evaluation = measures how well systems integrate text, images, data visualisations, and structured content
+- comparative evaluation methodology highlights
+    - open-source agents (e.g. agent-rl/research) prioritise factual reliability through explicit sourcing rules and conservative synthesis
+    - hallucination control = preventative citation requirements + verification steps within constrained environments
+    - uncertainty communication approaches = transparent presentation of confidence to aid user interpretation
+
+

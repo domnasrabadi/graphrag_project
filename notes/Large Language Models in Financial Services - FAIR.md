@@ -1,0 +1,74 @@
+---
+tags:
+- llm-risks
+- model-monitoring
+- llm-evaluation
+creation_date: '2025-07-13'
+---
+# 1 Large Language Models in Financial Services: Fair — A Framework for Implementation, Risk Mitigation, and Remediation
+
+## 1.1 Metadata
+- Author: Miquel Noguer i Alonso, Harry Mendell
+- Category: pdf
+- Document Tags: good 
+- URL: [link](https://download.ssrn.com/2025/3/27/5195816.pdf?response-content-disposition=inline&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEMf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJIMEYCIQDZpLF0iIdNu1VttG2pF4BYPd1V4aK30u%2BVA4rgYXNoSQIhAPzuB8TKvgTdPLCy8kkNT%2F3RfFgGX7wWDzB%2Bri%2FvEvXKKsUFCND%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQBBoMMzA4NDc1MzAxMjU3IgzkDEdjfxaBldScNxgqmQWRP1DlVxf%2BDNxQa%2FtKtZ2rAs0oKlD9yShAfW5ea6IIdlP4Nw%2FOzjpbssfUVj0meumOnin7%2Bqn%2FdnAGK0Z8U%2BSNykwm7KHbP5mWdFBftFfqrbw18LGepmFBogQfrvix0VdkAci2ndSpJpNkDGwSZF7eidvC30un2TAOLDWlo1WxJZ0hCShYc6NyXaEC0yU9GsfTyDcvOxENv6LHzLKy412t0WZ6rrnUOMdkROkMv7gDNduSAqj95vOhMxu5JXC3eWsIEW03X0cps4TJwdYp58oCbnczHymHUKMeGgYrtB0BCftLK%2BQr9R7VXmgiyaSXL%2F6nXsk45l%2BtoPx3Z%2FZOE1D6rDha2s22lEGIiPu%2B1HPXvBVQOUeJg4jMYzfEq0t0uegJUn%2FRV4gZtQUbXHX6KU0bvWjYXZ3ypB%2BY9ywM6vwTdTIiVt8c92tOcv9FOyvoLbHC2NSwzAYcKJb7lfR3KKSE72ZQYXUTgnRy9s%2B3wjjb9Cmkg5%2BMYgaJE5EgjbGaapK15Wdx94aFk7%2BZBBD6urh0bFrgUSxeSIeTq%2FfcOL8HbxyddvUVcj0DCRni%2FI7O3%2Fvc3cjq0UN5XVrWPH%2BuxCTW)
+## 1.2 Highlights
+- financial LLM implementation = examines how institutions deploy LLMs while managing sector-specific risks
+- four primary application domains
+    - summarisation + analysis of financial documents
+        - earnings calls
+        - market communications
+    - conversational interfaces for customers
+        - account management
+        - transaction-dispute resolution
+        - personalised product recommendations
+        - documentation assistance + simplification
+    - automated regulatory review
+        - filing analysis
+        - continuous policy compliance monitoring
+        - audit-trail analysis
+    - pattern-based risk detection
+        - fraud patterns
+        - operational risk monitoring
+- look-ahead bias = model accesses future information when predicting past or present conditions
+    - primary sources (temporal mixing)
+        - future information leakage
+        - cross-source contamination
+        - version inconsistencies
+- hallucination mitigation
+    - cross-verification systems = multiple domain agents cross-check outputs for consistency + correctness
+    - rigorous validation protocols = historical consistency checks + quantitative tests against trusted data
+    - automated alerting mechanisms = continuous monitoring triggers discrepancy alerts
+- data quality challenges
+    - cut-off data problems
+        - incomplete periods from reporting lags
+        - misaligned update cycles across sources
+        - partial-period handling difficulties
+    - real-time data access issues
+        - latency in streaming pipelines
+        - feed synchronisation problems
+        - validation of high-velocity streams
+    - general quality concerns
+        - format variability across sources
+        - difficulty merging heterogeneous datasets while preserving temporal integrity
+        - outdated or erroneous data risking flawed outputs
+- FAIR framework = financial-LLM validation methodology
+    - algorithm 1 validation protocol
+        - define domain-specific thresholds for accuracy, latency, reliability
+        - implement temporal partitioning for historical consistency checks
+        - monitor performance on core financial metrics
+        - maintain timestamped validation audit trails
+        - configure automated alerts for threshold breaches
+- complementary technical approaches
+    - enhanced dataset management
+        - temporal partitioning with version control
+        - retraining cycles aligned to reporting periods
+        - domain-specific data-quality verification
+    - multi-agent verification systems
+        - specialised agents per regulatory, market, operational perspective
+        - cross-validate outputs from diverse architectures
+        - leverage reasoning-agent advances (xAI 2025)
+    - symbolic integration
+        - financial knowledge graphs enhance interpretability
+        - logic-based checks against regulatory rules
+        - hybrid neural + symbolic systems for trustworthy responses

@@ -1,0 +1,16 @@
+[project]
+name = "graphrag"
+version = "0.1.0"
+description = "Personal GraphRAG over markdown notes"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "openai>=1.0.0",
+  "python-dotenv>=1.0.0",
+  "networkx>=3.3",
+  "numpy>=1.26",
+  "pyvis>=0.3.2",
+]
+
+[project.scripts]
+graphrag = "graphrag.cli:main"
