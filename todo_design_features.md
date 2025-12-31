@@ -14,6 +14,10 @@
 - Alias resolution + duplicate merge policy.
 - Contradiction checks: needed or not.
 - HITL feedback loop: how to operationalize approvals.
+- Isolated nodes: many nodes have degree=0; they don't help graph hops but their chunks still help via vector search.
+  - Option A: hide in visualization only; no retrieval impact.
+  - Option B: prune degree=0 nodes; smaller graph, potential loss if entity needed for linking later.
+  - Option C: add a second pass to infer links for isolated nodes; higher cost, risk of noisy edges.
 
 ## Additional backlog
 - Hybrid search (embeddings + keyword).
